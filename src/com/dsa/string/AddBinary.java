@@ -1,4 +1,4 @@
-package com.track;
+package com.dsa.string;
 
 public class AddBinary {
 	public String addBinary(String a, String b) {
